@@ -25,14 +25,4 @@
 
 ---
 
-## 📈 GitHub Stats
 
-![top1st's GitHub stats](https://github-readme-stats.vercel.app/api?username=top1st&show_icons=true&theme=dark)
-
----
-
-## 📫 Let's connect
-
-- [GitHub](https://github.com/top1st) – you're here
-- [Telegram]([https://t.me/applecryptodev](https://t.me/AppleCryptoDev)) – @AppleCryptoDev
-- Email – top1st102@outlookcom
