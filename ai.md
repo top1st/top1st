@@ -43,5 +43,8 @@ https://huggingface.co/bartowski/Qwen2-VL-7B-Instruct-GGUF/resolve/main/Qwen2-VL
 
 https://huggingface.co/bartowski/Qwen2-VL-7B-Instruct-GGUF/resolve/main/mmproj-Qwen2-VL-7B-Instruct-f16.gguf
 
+https://opencode.ai/update/api/latest/desktop/opencode/opencode-desktop-win-x64.exe
+
+
 
 https://gist.github.com/top1st/0076579abc9b0eeb7ef4ee887ad1c4ce/archive/83368f783dc1cbf51bc289003ab2a7f2367bec10.zip
